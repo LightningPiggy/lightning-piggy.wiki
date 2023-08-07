@@ -1,4 +1,3 @@
-# Roadmap
 ## August
 * Transition to new SBC due to obsolesce of LILYGO TTGO T5 2.66 E-paper SBC
 * Release FOSS MVP with:
