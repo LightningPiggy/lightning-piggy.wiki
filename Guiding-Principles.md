@@ -12,13 +12,16 @@
 ### Design
 [Penpot](https://penpot.app/) An open-source design and prototyping tool for product teams that allows full collaboration between designers and developers for real.
 3D Printing
+
 [FreeCad](https://www.freecad.org/) is an open-source parametric 3D modeler made primarily to design real-life objects of any size.
 
 ### Fundraising
 [Bitcoin](https://bitcoin.org/)-Only: The bitcoin rabbit hole is deep. It's so much more than a new kind of money.
+
 [Geyser.fund](https://geyser.fund/) A lightning-native crowdfunding platform that enables bitcoin creatives, educators, and community builders to realize their ideas through reward-based crowdfunding and grants.
 
 ### Integrations
 [ZapPlanner](https://zapplanner.albylabs.com/) for scheduled automatic recurring lightning payments
 Software Development
+
 [Github](https://github.com/LightningPiggy) platform and cloud-based service for software development and version control using Git, allowing developers to store and manage their code.
