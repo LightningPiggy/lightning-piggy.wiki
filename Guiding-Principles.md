@@ -6,6 +6,7 @@
 
 ### Communications
 [Nostr](https://nostr.com/) "nostr" stands for "Notes and Other Stuff Transmitted by Relays" and is an open protocol for censorship-resistant global network. Our nostr address is: npub1y2qcaseaspuwvjtyk4suswdhgselydc42ttlt0t2kzhnykne7s5swvaffq. You can also find us by searching for lightningpiggy@nostrplebs.com in a nostr client such as [Primal](https://primal.net/).
+
 [NostrChat](https://www.nostrchat.io/) Decentralised chat and direct messaging client using the nostr protocol. Our builders' chat page is currently in testing and can be found [here](https://www.nostrchat.io/channel/2455af6e14316a7d270cdd96865731e50a344a8cf8a67c560496f38070b87859).
 
 ### Design
