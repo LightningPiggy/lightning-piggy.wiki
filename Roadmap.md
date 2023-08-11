@@ -4,7 +4,7 @@
     * Combined screen (QR code, balance and recent transactions)
     * Start-up loading/reset screen image(s) for future sponsor(s), credits and personalisation
 * Launch MVP
-* Apply for Adopting Bitcoin (El Salvador) workshop
+* Apply for Adopting Bitcoin (El Salvador) workshop ✅
 * Apply for "Education in Bitcoin Communities" grant from Blink https://geyser.fund/grants/5
 
 ## September
