@@ -12,7 +12,7 @@ We recommend using this [server instance](https://legend.lnbits.com/?ref=lightni
 Please note this software is in BETA and you will need to bookmark/save the webpage for future access to your funds.
 
 ## Flashing the Firmware
-Use our custom built web installer to configure and flash the firmware to the device.
+Use our custom built [web installer](https://lightningpiggy.github.io/) to configure and flash the firmware to the device.
 
 # LILYGO TTGO T5 2.66 inch E-paper device
 The device does not turn on (device leds stay dark) when connected to my computer.
