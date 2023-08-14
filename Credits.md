@@ -4,7 +4,8 @@ We extend our heartfelt gratitude to everyone who has played a role in bringing 
 Volunteers who have contributed their expertise and knowledge to help develop the project. 
 
 * [DJ Valerie](https://twitter.com/djvalerieblove) - Bitcoin Kids
-* [Jurjen de Vries](https://twitter.com/jurjendevries) - Documentation & building
+* GA₿RI丰L - Prototype testing
+* [Jurjen de Vries](https://twitter.com/jurjendevries) - Documentation enhancements & prototype testing
 * [Orange Surf btc](https://primal.net/p/npub18h0w55nsp839ezxnggf00jd2xc6yl0ht62mf5p8wwllu8s80wdcs83ws8m) - Design
 * [Yvette](https://twitter.com/arbadacarbaYK) - Project & Dev
 * [Zobroj](https://primal.net/p/npub1dlhf5h6mgzs3lc7n3e8zenrzaj4kukm05ujwf0gzdgkvy5g6s52stupj4a) - Design
