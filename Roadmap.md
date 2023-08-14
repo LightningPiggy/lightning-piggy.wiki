@@ -1,43 +1,55 @@
-## August
+# Roadmap
+Make sats the savings standard for every child.
+
+## Time Horizons
+### Short Term
+Immediate goals
+* Apply for Adopting Bitcoin (El Salvador) workshop ✅
+* Apply for "Education in Bitcoin Communities" grant from Blink https://geyser.fund/grants/5
+
+### Two Weeks (TM)
+Upcoming
 * Transition to new SBC due to obsolesce of LILYGO TTGO T5 2.66 E-paper SBC
 * Release FOSS MVP with:
     * Combined screen (QR code, balance and recent transactions)
     * Start-up loading/reset screen image(s) for future sponsor(s), credits and personalisation
 * Launch MVP
-* Apply for Adopting Bitcoin (El Salvador) workshop ✅
-* Apply for "Education in Bitcoin Communities" grant from Blink https://geyser.fund/grants/5
-
-## September
+* Record instructional video with a young adopting bitcoin role model
 * Develop first 3D printed case option
-* Develop LP kit for resale
+* Develop LP kit for resale and community workshops
+* Finalise characters and origin story
 * Target a BTC Sessions review as soon as the MVP is launched
+* Create a 3D printed stencil for card and cardboard piggies
 
-## October
+### Long Term
+Strategic higher level objectives
+* Engage with sponsors and education partners to deploy the piggy to community groups around the world
+* Develop a Lightning Piggy wallet app that integrates sat incentives for learning and doing
+* Publish “Lightning Piggy LNBits” extension
+
+## Calendar
+Upcoming events
+
+### October
 * Source community kit in El Salvador/El Zonte for November workshops
 
-## November
+### November
 * Adopting Bitcoin workshop TBC ⛏️
 * First community group workshop working with Bitcoin Beach with possible sponsorship for the kits
 
-## December
+### December
 * "Adopt a Piggy for Christmas" campaign
 
-## January
-
-##  February
-
-## March
-
-## April
+### April
 * Source community kit in Prague/Czech Republic for May workshops
 
-## May
+### May
 * BTC Prague workshop TBC
 
-## June
+### June
 * Source community kit and sponsor in Nashville/US for July workshop
 
-## July
+### July
 * Bitcoin kids month initiative
 * Bitcoin 2024 Nashville workshop TBC
 * BTC Adventure 2024
