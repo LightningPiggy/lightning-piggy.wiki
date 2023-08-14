@@ -20,9 +20,11 @@ Those who have taken on a voluntary role and are actively making a significant c
 * [Thomas Farstrike](https://twitter.com/ThomasFarstrike) - Project & Dev
 
 # Special thanks to…
-* [Samatha de Waal](https://twitter.com/SamTheBTCKid) - For her inspirational speech at BTC Prague 2023 where she gave praise to the project
-* [Ben de Waal](https://twitter.com/Ben_deWaal) - For graciously taking the time to build one of the early prototypes
 * [Adopting Bitcoin](https://twitter.com/AdoptingBTC) 2022 team - For letting us present our pitch and provide the first Lightning Piggy workshop
+* [Ben de Waal](https://twitter.com/Ben_deWaal) - For graciously taking the time to build one of the early prototypes
+* [Bolt.fun](https://bolt.fun) - For providing the impetus to get building
+* [Geyser.fund](https://geyser.fund/project/lightningpiggy) - For creating the best crowdfunding platform ever and the amazing people on this platform who have contributed sats to support the project
+* [Samatha de Waal](https://twitter.com/SamTheBTCKid) - For her inspirational speech at BTC Prague 2023 where she gave praise to the project
 
 # The Spark
 Lighting Piggy was born in an Amsterdam bar during Bitcoin 2022. Bitcoin3us was looking for an LNbits developer to build the first lightning enabled piggy bank for a www.Bolt.fun competition that was running at the time. BlackCoffee had been meaning to build something similar for his kids and that’s how Lightning Piggy entered the world.
