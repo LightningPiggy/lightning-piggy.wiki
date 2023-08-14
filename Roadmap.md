@@ -19,6 +19,7 @@ Upcoming
 * Finalise characters and origin story
 * Target a BTC Sessions review as soon as the MVP is launched
 * Create a 3D printed stencil for card and cardboard piggies
+* Create a model Hope House children's savings bank option in collaboration with the team there
 
 ### Long Term
 Strategic higher level objectives
