@@ -1,0 +1,27 @@
+We extend our heartfelt gratitude to everyone who has played a role in bringing this little piggy to market.
+
+# Contributors
+Volunteers who have contributed their expertise and knowledge to help develop the project. 
+
+* [DJ Valerie](https://twitter.com/djvalerieblove) - Bitcoin Kids
+* [Jurjen de Vries](https://twitter.com/jurjendevries) - Documentation & building
+* [Orange Surf btc](https://primal.net/p/npub18h0w55nsp839ezxnggf00jd2xc6yl0ht62mf5p8wwllu8s80wdcs83ws8m) - Design
+* [Yvette](https://twitter.com/arbadacarbaYK) - Project & Dev
+* [Zobroj](https://primal.net/p/npub1dlhf5h6mgzs3lc7n3e8zenrzaj4kukm05ujwf0gzdgkvy5g6s52stupj4a) - Design
+
+# Core Team
+Those who have taken on a voluntary role and are actively making a significant contribution of their time to the project.
+
+* [Bitcoin3us](https://primal.net/p/npub1dwekunm9w9agazkwcq88ymxmj0j3qgxcu4mwfqnjqvyusa9cuxrs0wsqel) - Project
+* [BlackCoffee](https://primal.net/p/npub1dqepr0g4t3ahvnjtnxazvws4rkqjpxl854n29wcew8wph0fmw90qlsmmgt) - Project & Dev
+* [Marina](https://twitter.com/LadyM_BTC) - Finance
+* [Jake](https://primal.net/p/npub1a8us7vr738n7cvdxh0gdtnt5qzrk4qe3qklhmsrs45llq2k48agqjkrvn3) - Project
+* [Thomas Farstrike](https://twitter.com/ThomasFarstrike) - Project & Dev
+
+# Special thanks to…
+* [Samatha de Waal](https://twitter.com/SamTheBTCKid) - For her inspirational speech at BTC Prague 2023 where she gave praise to the project
+* [Ben de Waal](https://twitter.com/Ben_deWaal) - For graciously taking the time to build one of the early prototypes
+* [Adopting Bitcoin](https://twitter.com/AdoptingBTC) 2022 team - For letting us present our pitch and provide the first Lightning Piggy workshop
+
+# The Spark
+Lighting Piggy was born in an Amsterdam bar during Bitcoin 2022. Bitcoin3us was looking for an LNbits developer to build the first lightning enabled piggy bank for a www.Bolt.fun competition that was running at the time. BlackCoffee had been meaning to build something similar for his kids and that’s how Lightning Piggy entered the world.
