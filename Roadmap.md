@@ -4,14 +4,15 @@ Make sats the savings standard for every child.
 ### Short Term
 Immediate goals
 * Apply for Adopting Bitcoin (El Salvador) workshop ✅
-* Apply for "Education in Bitcoin Communities" grant from Blink https://geyser.fund/grants/5
+* Apply for "Education in Bitcoin Communities" grant from Blink https://geyser.fund/grants/5 ✅
+* Apply for [OpenSats](https://opensats.org/apply) funding
 
 ### Two Weeks (TM)
 Upcoming
-* Transition to new SBC due to obsolesce of LILYGO TTGO T5 2.66 E-paper SBC
+* Transition to new SBC due to obsolesce of LILYGO TTGO T5 2.66 E-paper SBC ✅
 * Release FOSS MVP with:
-    * Combined screen (QR code, balance and recent transactions)
-    * Start-up loading/reset screen image(s) for future sponsor(s), credits and personalisation
+    * Combined screen (QR code, balance and recent transactions) ✅
+    * Start-up loading/reset screen image(s) for future sponsor(s), credits and personalisation ✅
 * Launch MVP
 * Record instructional video with a young adopting bitcoin role model
 * Develop first 3D printed case option
