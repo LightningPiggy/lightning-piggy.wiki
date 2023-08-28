@@ -46,3 +46,4 @@ Alternative Editions: The LP concept can be carried over to serve alternative us
 ***
 
 ## Call Notes - Monday, August 7th
+pending
