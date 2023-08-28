@@ -19,7 +19,7 @@ Upcoming
 * Develop LP kit for resale and community workshops
 * Finalise characters and origin story
 * Target a BTC Sessions review as soon as the MVP is launched
-* Notify BTC Review podcast of new release and features
+* Notify Bitcoin Review podcast of new release and features
 * Create a 3D printed stencil for card and cardboard piggies
 * Create a model Hope House children's savings bank option in collaboration with the team there
 
