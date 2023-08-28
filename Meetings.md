@@ -46,4 +46,30 @@ Alternative Editions: The LP concept can be carried over to serve alternative us
 ***
 
 ## Call Notes - Monday, August 7th
-pending
+### Attendees
+Jakob, Thomas and Bitcoin3us
+
+### Notes
+
+Roadmap: A copy of the roadmap will be published online (website and social). A staging area where we can collaborate with regards to content going online has been added to the [LP GitHub page](https://github.com/LightningPiggy/lightning-piggy/wiki)
+Said roadmap is [here](https://github.com/LightningPiggy/lightning-piggy/wiki/Roadmap)
+
+Please feel free to review/comment/edit this, and future docs, as you see fit.
+
+LP Workshop Opportunity for Adopting Bitcoin in El Salvador: @Bitcoin3us to apply [here](https://talks.adoptingbitcoin.org/adopting-bitcoin-2023/submit)
+
+Hardware: The room for creativity is wide-open with several 3D printed shells on thingiverse that can be modified to house a lilygo board. FreeCAD has been added to the list of ‘build in public’ tools [here](https://github.com/LightningPiggy/lightning-piggy/wiki/Guiding-Principles)
+
+Software: Thomas is making good progress on the second bounty and has refactored the code and adapted it for the new board and 2.13 inch screen, as well as introducing several functional improvements including: layout, fonts, logos, and payment message processing. He has also been developing server-side php scripts for the sharing of *opt-in* usage information and approximate location metrics in return for on-piggy software version update notifications. One particularly interesting anonymous  global usage metric would be the “total sats saved”. The latest code is availed [here](https://github.com/LightningPiggy/lightning-piggy/tree/master) for testing.
+
+Website & Online: Pertinent information contained in the shared Google docs will be consolidated and moved across to the Github LP wiki where applicable. ACTION: Bitcoin3us
+Furthermore, the following new pages are to be added to the website:
+ ⁃ Credits: Core team, Contributors, Sponsors, Partners
+ ⁃ Principles: Mission, Vision, FOSS, Build in public.
+ ⁃ Similar “Bitcoin kids” FOSS resources.
+
+Finances: ACTION: Bitcoin3us to apply for Education in Bitcoin Communities grant from [Blink](https://geyser.fund/grants/5)
+
+As soon as we’re happy that the MVP LP and associated resources are ready for prime-time, there will be many opportunities to pitch the project. The following platforms would be worth approaching to get the word out: Bitcoin Review Podcast, Bitcoin Brazil, No BS Bitcoin etc.
+
+Next meeting: Same day and time next week (Monday, 15:00 CET).
