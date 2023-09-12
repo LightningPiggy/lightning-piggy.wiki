@@ -37,7 +37,7 @@ Funding: ACTION: Richard to draft OpenSats funding application.
 
 ACTION: Jakob to explore opportunities to work with Galoy for Adopting Bitcoin workshops in El Salvador.
 
-Build Page Updates: ACTION: Bitcoin3u to add pertinent disclaimers, warnings and cautions to LP website build page.
+Build Page Updates: ACTION: Richard to add pertinent disclaimers, warnings and cautions to LP website build page.
 
 Battery: During development testing battery life has been found to drain during certain conditions, such as difficulty connecting to wifi (the device currently keeps trying), and communicating with the LNBits server (when the device successfully connects to LNbits, but does not receive a reply). Solutions discussed include employing a watchdog feature, and smarter sleep functionality. ACTION: Thomas to file GitHub issues for high priority bugs.
 
