@@ -55,3 +55,7 @@ Upcoming events
 * Bitcoin kids month initiative
 * Bitcoin 2024 Nashville workshop TBC
 * BTC Adventure 2024
+
+# Feature Requests
+### Software
+* Include a screen with the most recent outgoing transactions. Suggestion credit: Gabriel. Implementation Credit: Pending. 
