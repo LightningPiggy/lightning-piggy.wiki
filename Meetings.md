@@ -1,3 +1,49 @@
+## Call Notes - Monday, December 5th
+
+### Attendees
+Jakob, Thomas and Richard
+
+### Notes
+
+El Salvador Trip Debrief: Jake and Richard provided a debrief of the El Salvador Mi Premier Bitcoin ‘un-conference’ and Adopting Bitcoin workshops.
+
+Mi Premier Bitcoin UnConference feedback: New connections were established with respect to other bitcoin for kids education projects reference [econokidz.com](http://econokidz.com/) (Ian Foster), and the UK Sovereign Student Project that brings bitcoin education to secondary schools in the UK (Huxley).
+
+Potential investor meeting: Founders of a new exchange based in the US (name kept private) showed a strong interest in the project.  The company wants to encourage bitcoin usage for the whole family, and they would like to offer clients with the devices as part of their service offering. A separate meeting needs to take place with the core team to decide how it wishes to engage with potential corporate clients.
+HopeHouse meeting: A meeting took place with two of the founders. There is Interest to acquire 100 units for possible use as graduation awards. ACTION: Core team to provide a quotation.
+Unit pricing & Sales in USD for reference: 55 Assembly | 40 SBC | 18 Case | 10 battery
+Piggy POS link used: https://btcpay0.voltageapp.io/apps/hvm8yX149GyDtGgBN2xq4Q4m8Av/pos
+ACTION: Jake to check and confirm sales numbers. COMPLETE
+
+Madeira Conference - March 1-3, 2023
+The event will be family friendly, with a kids zone and free tickets for under 16s.
+ACTION: RT to seek advice from Ben Arc with regards to having a build area at the conference and tickets for speakers. COMPLETE
+Include a daily competition (drawing/building) for in return for raising awareness of the project.
+
+Bug Bounty: “From Production to Performance” Update
+Separate bounties will be applied to the following key software bugs/enhancements:
+#1 Battery drain issue https://github.com/LightningPiggy/lightning-piggy/issues/1
+#2 Awake mode and smart sleep duration https://github.com/LightningPiggy/lightning-piggy/issues/2
+#3 Piggy sleeping Zzzzz indicator https://github.com/LightningPiggy/lightning-piggy/issues/3
+#5 Generic notification code https://github.com/LightningPiggy/lightning-piggy/issues/5
+Note issue #4 listed on LP github will be integrated with a future ‘multiple screens’ option enhancement.
+ACTION: RT to price the bounties and garner external industry support to boost them.
+Consider listing the bounties on: https://bitcoinbounties.org/
+Reference: https://github.com/LightningPiggy/lightning-piggy/issues
+
+Dedicated LNBits Server
+The core team needs to consider how to best structure having an optional, but dedicated, LP server instance, what LSP setup to deploy (such as Voltage - post meeting note Nodeless is no longer operational), and how we can balance the risks against having a new value stream to fund the project. Target the Madeira conference to have something in place.
+
+Multiple Screen Future Feature Idea
+Here’s a list of screen options, which could be selected and customised during configuration:
+Home Screen (Sat balance and recent transactions)
+Savings Screen (Sat balance and percentage progress to a number of saving goals)
+Purchasing Power (Sat balance, fiat balance and purchasing power in chosen units, such as ice creams, skateboards, dolls, or books etc)
+Quotes (Sat balance & Quotes) - Loan Rookie (staring point)
+Status and Update screen with QR code link to update advice https://github.com/LightningPiggy/lightning-piggy/issues/4
+
+***
+
 ## Call Notes - Monday, September 11th
 
 ### Attendees
