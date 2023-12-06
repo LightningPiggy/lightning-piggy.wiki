@@ -10,7 +10,9 @@ El Salvador Trip Debrief: Jake and Richard provided a debrief of the El Salvador
 Mi Premier Bitcoin UnConference feedback: New connections were established with respect to other bitcoin for kids education projects reference [econokidz.com](http://econokidz.com/) (Ian Foster), and the UK Sovereign Student Project that brings bitcoin education to secondary schools in the UK (Huxley).
 
 Potential investor meeting: Founders of a new exchange based in the US (name kept private) showed a strong interest in the project.  The company wants to encourage bitcoin usage for the whole family, and they would like to offer clients with the devices as part of their service offering. A separate meeting needs to take place with the core team to decide how it wishes to engage with potential corporate clients.
+
 HopeHouse meeting: A meeting took place with two of the founders. There is Interest to acquire 100 units for possible use as graduation awards. ACTION: Core team to provide a quotation.
+
 Unit pricing & Sales in USD for reference: 55 Assembly | 40 SBC | 18 Case | 10 battery
 Piggy POS link used: https://btcpay0.voltageapp.io/apps/hvm8yX149GyDtGgBN2xq4Q4m8Av/pos
 ACTION: Jake to check and confirm sales numbers. COMPLETE
@@ -22,10 +24,12 @@ Include a daily competition (drawing/building) for in return for raising awarene
 
 Bug Bounty: “From Production to Performance” Update
 Separate bounties will be applied to the following key software bugs/enhancements:
-#1 Battery drain issue https://github.com/LightningPiggy/lightning-piggy/issues/1
-#2 Awake mode and smart sleep duration https://github.com/LightningPiggy/lightning-piggy/issues/2
-#3 Piggy sleeping Zzzzz indicator https://github.com/LightningPiggy/lightning-piggy/issues/3
-#5 Generic notification code https://github.com/LightningPiggy/lightning-piggy/issues/5
+
+1. Battery drain issue https://github.com/LightningPiggy/lightning-piggy/issues/1
+2. Awake mode and smart sleep duration https://github.com/LightningPiggy/lightning-piggy/issues/2
+3. Piggy sleeping Zzzzz indicator https://github.com/LightningPiggy/lightning-piggy/issues/3
+4. Generic notification code https://github.com/LightningPiggy/lightning-piggy/issues/5
+
 Note issue #4 listed on LP github will be integrated with a future ‘multiple screens’ option enhancement.
 ACTION: RT to price the bounties and garner external industry support to boost them.
 Consider listing the bounties on: https://bitcoinbounties.org/
