@@ -40,11 +40,11 @@ The core team needs to consider how to best structure having an optional, but de
 
 Multiple Screen Future Feature Idea
 Here’s a list of screen options, which could be selected and customised during configuration:
-Home Screen (Sat balance and recent transactions)
-Savings Screen (Sat balance and percentage progress to a number of saving goals)
-Purchasing Power (Sat balance, fiat balance and purchasing power in chosen units, such as ice creams, skateboards, dolls, or books etc)
-Quotes (Sat balance & Quotes) - Loan Rookie (staring point)
-Status and Update screen with QR code link to update advice https://github.com/LightningPiggy/lightning-piggy/issues/4
+* Home Screen (Sat balance and recent transactions)
+* Savings Screen (Sat balance and percentage progress to a number of saving goals)
+* Purchasing Power (Sat balance, fiat balance and purchasing power in chosen units, such as ice creams, skateboards, dolls, or books etc)
+* Quotes (Sat balance & Quotes) - Loan Rookie (staring point)
+* Status and Update screen with QR code link to update advice https://github.com/LightningPiggy/lightning-piggy/issues/4
 
 ***
 
