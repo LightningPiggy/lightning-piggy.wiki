@@ -29,4 +29,4 @@ Those who have taken on a voluntary role and are actively making a significant c
 * [Samatha de Waal](https://twitter.com/SamTheBTCKid) - For her inspirational speech at BTC Prague 2023 where she gave praise to the project
 
 # The Spark
-LightingPiggy was born in an Amsterdam bar during Bitcoin 2022. Bitcoin3us was looking for an LNbits developer to build the first lightning enabled piggy bank for a www.Bolt.fun competition that was running at the time. BlackCoffee had been meaning to build something similar for his kids and that’s how Lightning Piggy entered the world.
+LightingPiggy was born in an Amsterdam bar during Bitcoin 2022. Bitcoin3us was looking for an LNbits developer to build the first lightning enabled piggy bank for a www.Bolt.fun competition that was running at the time. BlackCoffee had been meaning to build something similar for his kids and that’s how LightningPiggy entered the world.
