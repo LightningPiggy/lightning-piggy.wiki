@@ -3,6 +3,7 @@ We extend our heartfelt gratitude to everyone who has played a role in bringing 
 # Contributors
 Volunteers who have contributed their expertise and knowledge to help develop the project. 
 
+* [Bitko Yinowsky](https://bitko.cc) - Logo and character design
 * [DJ Valerie](https://twitter.com/djvalerieblove) - Bitcoin Kids
 * GA₿RI丰L - Prototype testing
 * [Jurjen de Vries](https://twitter.com/jurjendevries) - Workshop, Documentation enhancements & prototype testing
