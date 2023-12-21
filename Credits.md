@@ -15,10 +15,10 @@ Volunteers who have contributed their expertise and knowledge to help develop th
 # Core Team
 Those who have taken on a voluntary role and are actively making a significant contribution of their time to the project.
 
-* [Richard](https://primal.net/p/npub1dwekunm9w9agazkwcq88ymxmj0j3qgxcu4mwfqnjqvyusa9cuxrs0wsqel) - Project
 * [BlackCoffee](https://primal.net/p/npub1dqepr0g4t3ahvnjtnxazvws4rkqjpxl854n29wcew8wph0fmw90qlsmmgt) - Project & Dev
 * [Marina](https://twitter.com/LadyM_BTC) - Finance
 * [Jake](https://primal.net/p/npub1a8us7vr738n7cvdxh0gdtnt5qzrk4qe3qklhmsrs45llq2k48agqjkrvn3) - Project
+* [Richard](https://primal.net/p/npub1dwekunm9w9agazkwcq88ymxmj0j3qgxcu4mwfqnjqvyusa9cuxrs0wsqel) - Project
 * [Thomas Farstrike](https://twitter.com/ThomasFarstrike) - Project & Dev
 
 # Special thanks to…
