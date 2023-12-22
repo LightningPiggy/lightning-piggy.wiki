@@ -26,8 +26,8 @@ Upcoming
 ### Long Term
 Strategic higher level objectives
 * Engage with sponsors and education partners to deploy the piggy to community groups around the world
-* Develop a Lightning Piggy wallet app that integrates sat incentives for learning and doing
-* Publish “Lightning Piggy LNBits” extension
+* Develop a LightningPiggy wallet app that integrates sat incentives for learning and doing
+* Publish “LightningPiggy LNBits” extension
 
 ## Calendar
 Upcoming events
