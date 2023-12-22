@@ -117,7 +117,7 @@ Support Page: Website to include a dedication "Support" page where visitors can 
 
 Going forward, meeting agendas and notes will be housed on the "Meeting Wiki" for ease of communication and greater transparency.
 
-Project Branding: “LightningPiggy” or “Lightning Piggy”? There were no strong feelings either way. ACTION: Richard to consult the Bitcoin Design Guide team for branding advice.
+Project Branding: “LightningPiggy” or “LightningPiggy”? There were no strong feelings either way. ACTION: Richard to consult the Bitcoin Design Guide team for branding advice.
 
 Alternative Editions: The LP concept can be carried over to serve alternative use cases with minimal adjustments, only limited by one's imagination. Jakob proposed developing a "Wall Edition" by incorporating the board and screen in a picture frame for hanging.
 
