@@ -1,4 +1,4 @@
-Welcome to the Lightning Piggy wiki!
+Welcome to the LightningPiggy wiki!
 
 This is a staging area for information that will be published on www.LightningPiggy.com
 
