@@ -22,6 +22,7 @@ Those who have taken on a voluntary role and are actively making a significant c
 * [Thomas Farstrike](https://twitter.com/ThomasFarstrike) - Project & Dev
 
 # Special thanks to…
+* [Bitcoin Atlantis 2024](https://bitcoinatlantis.com/?ref=lightningpiggy.com) - For embracing the project and providing the perfect family-friendly environment for learning.
 * [Adopting Bitcoin 2023](https://twitter.com/AdoptingBTC) - For continuing to support the FOSS project with hands-on workshops
 * [Adopting Bitcoin 2022](https://twitter.com/AdoptingBTC) - For being there every step of the way from providing a platform for the first pitch, project presentation, and now hands-on workshops
 * [Ben de Waal](https://twitter.com/Ben_deWaal) - For graciously taking the time to build one of the early prototypes
