@@ -11,6 +11,7 @@ Volunteers who have contributed their expertise and knowledge to help develop th
 * Piertrt - Workshop
 * [Yvette](https://twitter.com/arbadacarbaYK) - Project & Dev
 * [Zobroj](https://primal.net/p/npub1dlhf5h6mgzs3lc7n3e8zenrzaj4kukm05ujwf0gzdgkvy5g6s52stupj4a) - Design
+* [Valentina Picozzi](https://twitter.com/satoshigallery?ref=lightningpiggy.com) - Character design
 
 # Core Team
 Those who have taken on a voluntary role and are actively making a significant contribution of their time to the project.
