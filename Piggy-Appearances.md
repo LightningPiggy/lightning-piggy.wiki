@@ -18,5 +18,5 @@ Bitcoin 2024 Nashville
 Lugano, Switzerland
 
 ## 2023
-Adopting Bitcoin, El Salvador
-Bitcoin 2023 Amsterdam
+✅ Adopting Bitcoin, El Salvador
+✅ Bitcoin 2023 Amsterdam
