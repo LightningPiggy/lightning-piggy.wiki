@@ -19,4 +19,5 @@ Lugano, Switzerland
 
 ## 2023
 ✅ Adopting Bitcoin, El Salvador
+
 ✅ Bitcoin 2023 Amsterdam
