@@ -2,11 +2,17 @@
 Lugano, Switzerland?
 
 # 2024
+May
+Adopting Bitcoin, Arnhem
+
 March
 Bitcoin Atlantis, Madeira
 
-July
+June
 BTC Prague, Prague
+
+July
+Bitcoin 2024 Nashville
 
 # 2023
 Adopting Bitcoin, El Salvador
