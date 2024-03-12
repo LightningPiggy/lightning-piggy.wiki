@@ -2,6 +2,9 @@
 Lugano, Switzerland
 
 ## 2024
+### March
+✅ Bitcoin Atlantis, Madeira
+
 ### May
 Adopting Bitcoin, Arnhem
 
