@@ -1,24 +1,24 @@
 ## 2025
-Lugano, Switzerland
+🔨 Lugano, Switzerland
 
 ## 2024
 ### March
 ✅ Bitcoin Atlantis, Madeira
 
 ### May
-Adopting Bitcoin, Arnhem
+🔨 Adopting Bitcoin, Arnhem
 
 March
-Bitcoin Atlantis, Madeira
+🔨 Bitcoin Atlantis, Madeira
 
 ### June
-BTC Prague, Prague
+🔨 BTC Prague, Prague
 
 ### July
-Bitcoin 2024 Nashville
+🔨 Bitcoin 2024 Nashville
 
 ### October
-Lugano, Switzerland
+🔨 Lugano, Switzerland
 
 ## 2023
 ### November
