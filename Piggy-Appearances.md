@@ -1,5 +1,5 @@
 # 2025
-Lugano, Switzerland?
+Lugano, Switzerland
 
 # 2024
 May
@@ -13,6 +13,9 @@ BTC Prague, Prague
 
 July
 Bitcoin 2024 Nashville
+
+October
+Lugano, Switzerland
 
 # 2023
 Adopting Bitcoin, El Salvador
