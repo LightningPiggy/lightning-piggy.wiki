@@ -22,6 +22,7 @@
 
 ### November
 🔨 SATS CONF, Brazil
+
 🔨 Adopting Bitcoin, El Salvador
 
 ## 2023
