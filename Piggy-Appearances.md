@@ -20,6 +20,10 @@
 ### October
 🔨 Lugano, Switzerland
 
+### November
+🔨 SATS CONF, Brazil
+🔨 Adopting Bitcoin, El Salvador
+
 ## 2023
 ### November
 ✅ Adopting Bitcoin, El Salvador
