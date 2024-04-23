@@ -6,6 +6,8 @@
 
 * Include a screen with the most recent outgoing transactions. Suggestion credit: GA₿RI丰L | Implementation credit: Pending.
 
+# Completed
+
 ### Performance
 
 * Vary the update frequency automatically depending if the board is connect to external power, or via its internal battery. Implementation credit: [Thomas Farstrike](https://github.com/ThomasFarstrike).
