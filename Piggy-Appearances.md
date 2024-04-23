@@ -8,9 +8,6 @@
 ### May
 🔨 Adopting Bitcoin, Arnhem
 
-### March
-🔨 Bitcoin Atlantis, Madeira
-
 ### June
 🔨 BTC Prague, Prague
 
