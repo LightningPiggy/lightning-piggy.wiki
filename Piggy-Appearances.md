@@ -14,6 +14,9 @@
 ### July
 🔨 Bitcoin 2024 Nashville
 
+### September
+🔨 Learning Bitcoin, Victoria, BC Canada
+
 ### October
 🔨 Lugano, Switzerland
 
