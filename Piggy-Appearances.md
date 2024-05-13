@@ -6,7 +6,7 @@
 ✅ Bitcoin Atlantis, Madeira
 
 ### May
-🔨 25th Adopting Bitcoin, Arnhem
+🔨 25th [Adopting Bitcoin](https://adoptingbitcoinarnhem.com/), Arnhem
 
 ### June
 🔨 BTC Prague, Prague
