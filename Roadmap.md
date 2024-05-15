@@ -24,7 +24,7 @@ Make sats the savings standard for every child.
 ## Develop a product viable for mass production
 * Custom Open-Source PCB: Reduce unit costs and dependency on LilyGo, improve USB port access, and integrate a tilt sensor.
 
-## Time Horizons
+## Actions
 ### Short Term
 Immediate goals
 * Apply for Adopting Bitcoin (El Salvador) workshop ✅
